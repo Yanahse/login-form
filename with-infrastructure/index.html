@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Вход</title>
+        <link rel="stylesheet" href="style.css" />
+        <script type="module" src="./script.ts"></script>
+    </head>
+    <body>
+        <header>
+            <a class="logo" href="#">Login</a>
+            <button type="button" id="snow-button">Отключить снег</button>
+        </header>
+
+        <main>
+            <section class="card">
+                <h1>Вход</h1>
+
+                <div class="social">
+                    <button type="button">Войти через Google</button>
+                    <button type="button">Войти через Apple</button>
+                </div>
+
+                <div class="divider">или</div>
+
+                <form id="login-form" novalidate>
+                    <label for="email">Электронная почта</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Электронная почта"
+                        required
+                    />
+
+                    <label for="password">Пароль</label>
+                    <div class="password">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Пароль"
+                            required
+                        />
+                        <button type="button" id="show">Показать</button>
+                    </div>
+
+                    <a href="#">Забыли пароль?</a>
+
+                    <label class="remember">
+                        <input type="checkbox" id="remember" />
+                        Запомнить меня
+                    </label>
+
+                    <button type="submit" class="submit">Войти</button>
+
+                    <p id="message" aria-live="polite"></p>
+                </form>
+            </section>
+
+            <p class="register">Нет аккаунта? <a href="#">Зарегистрироваться</a></p>
+        </main>
+
+        <footer>
+            <span>Login &copy; 2026</span>
+            <a href="#">Пользовательское соглашение</a>
+            <a href="#">Политика конфиденциальности</a>
+        </footer>
+        <div id="snow" aria-hidden="true"></div>
+    </body>
+</html>
